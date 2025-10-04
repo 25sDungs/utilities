@@ -1,0 +1,84 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-size: medium;
+  background-color: rgb(227, 213, 231);
+  border-radius: 5px;
+  border: rgb(227, 213, 231) 0px;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.border {
+  border-radius: 50px;
+  border: black 2px solid;
+}
+
+.square-border {
+  border: 2px lightgreen solid;
+  border-radius: 10px;
+}
+
+.flex {
+  display: flex;
+}
+
+.align-center {
+  align-items: center;
+}
+
+body {
+  background-color: rgb(251, 244, 253);
+}
+
+.bg-white {
+  background-color: white;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.8);
+  margin-right: 8px;
+}
+
+.no-border {
+  border: 0px none;
+}
